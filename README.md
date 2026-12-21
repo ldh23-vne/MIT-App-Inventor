@@ -265,7 +265,7 @@ chmod +x push.sh
 ./push.sh "Thêm ảnh test"
 ```
 
-**Link repository:** https://github.com/&lt;ten-tai-khoan&gt;/GiaiPTBac1
+**Link repository:** [https://github.com/&lt;ten-tai-khoan&gt;/GiaiPTBac1](https://github.com/ldh23-vne/MIT-App-Inventor)
 
 ---
 
