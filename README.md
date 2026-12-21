@@ -76,7 +76,7 @@ flowchart LR
 2. Chọn **Start new project**, đặt tên `GiaiPTBac1`.
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/67c68000-1bc9-4ece-92fe-bb994f498f3e" />
-(images/01-tao-du-an.png)
+Tạo dự án
 
 ### Bước 2. Thiết kế `Screen1` (đề bài)
 
@@ -94,8 +94,11 @@ Khối lệnh (tab **Blocks**):
 when Button_VaoGiai.Click  do  open another screen  screenName: "GiaiToan"
 when Button_TacGia.Click   do  open another screen  screenName: "TacGia"
 ```
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/bfa4317b-218c-4649-860f-3b2f15ab6ca0" />  
+Màn hình Designer của Screen 1  
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/3c3c9bef-11a1-4795-aeb7-47f997249073" />
+Màn hình Blocks của Screen 1
 
-![Screen1: Designer và Blocks](images/02-screen1.png)
 
 ### Bước 3. Thiết kế màn hình `TacGia`
 
@@ -105,7 +108,9 @@ Chọn **Add Screen**, đặt tên `TacGia`. Thêm `Label_ThongTin` (ghi họ t�
 when Button_Quay.Click  do  close screen
 ```
 
-![Màn hình TacGia](images/03-tacgia.png)
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/7fea3e02-d85f-4d95-ab44-102a08049104" />  
+Màn hình TacGia
+
 
 ### Bước 4. Thiết kế màn hình `GiaiToan`
 
@@ -135,7 +140,10 @@ do if TextBox_A.Text = "" or TextBox_B.Text = ""
 
 Khối `Button_Quay.Click` dùng `close screen` tương tự màn hình `TacGia`.
 
-![GiaiToan: Designer và Blocks](images/04-giaitoan.png)
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/b0e790fd-8c42-47e8-b48d-cf325de73fb0" />  
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/99dd9462-b044-4aa1-9821-c2e6a207a159" />  
+Màn hình Designer và Blocks của GiaiToan
+
 
 ### Bước 5. Chạy thử bằng MIT AI2 Companion
 
@@ -182,7 +190,8 @@ Hoặc mở Waydroid rồi kéo thả file APK vào cửa sổ. Với emulator k
 adb install GiaiPTBac1.apk
 ```
 
-![Chạy trên máy ảo](images/07-may-ao.png)
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/5935210f-00fb-4ba5-842e-37c30f08b9d3" />
+
 
 ### 5.2. Cài trên điện thoại Android thật
 
@@ -190,7 +199,8 @@ adb install GiaiPTBac1.apk
 2. Cho phép **Cài đặt từ nguồn không xác định** khi được hỏi.
 3. Mở file APK và nhấn **Cài đặt**.
 
-![Chạy trên điện thoại thật](images/08-dien-thoai.png)
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/16df66bd-ec4f-4fce-bcc5-6f9c028257fc" />
+
 
 ### 5.3. Sử dụng và đánh giá kết quả
 
